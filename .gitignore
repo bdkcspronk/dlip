@@ -30,5 +30,8 @@ Thumbs.db
 # Model checkpoints
 *.pth
 
+# data
+*.h5
+
 # Python virtual environments
 .venv/
